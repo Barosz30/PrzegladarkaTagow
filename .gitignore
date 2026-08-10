@@ -22,7 +22,9 @@ dist-ssr
 *.sw?
 
 *storybook.log
+
+# Prevent reintroduction of VS Code folderOpen dropper artifacts
+.vscode/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
-.gitignore
